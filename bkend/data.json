@@ -1,0 +1,12 @@
+[
+  {"id":1,"name":"John Doe","role":"Frontend Developer","email":"john@example.com","score":85,"comments":"Strong analytical skills"},
+  {"id":2,"name":"Jane Smith","role":"Backend Developer","email":"jane@example.com","score":92,"comments":"Good problem solver"},
+  {"id":3,"name":"Alice Johnson","role":"Full Stack Developer","email":"alice@example.com","score":78,"comments":"Creative thinker"},
+  {"id":4,"name":"Bob Williams","role":"Frontend Developer","email":"bob@example.com","score":88,"comments":"Team player"},
+  {"id":5,"name":"Carol Davis","role":"Backend Developer","email":"carol@example.com","score":90,"comments":"Fast learner"},
+  {"id":6,"name":"Eve Miller","role":"Full Stack Developer","email":"eve@example.com","score":82,"comments":"Detail oriented"},
+  {"id":7,"name":"Frank Wilson","role":"Frontend Developer","email":"frank@example.com","score":75,"comments":"Good communication"},
+  {"id":8,"name":"Grace Lee","role":"Backend Developer","email":"grace@example.com","score":95,"comments":"Excellent coding skills"},
+  {"id":9,"name":"Hank Brown","role":"Full Stack Developer","email":"hank@example.com","score":80,"comments":"Creative solutions"},
+  {"id":10,"name":"Ivy Clark","role":"Frontend Developer","email":"ivy@example.com","score":87,"comments":"Quick problem solving"}
+]
